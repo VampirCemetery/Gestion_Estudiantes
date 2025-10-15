@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Estudiantes - ES6+ </title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1> Gestor de Estudiantes ES6+</h1>
+            <p>Gestión moderna con JavaScript contemporáneo</p>
+        </header>
+        
+        <div class="dashboard">
+            <div class="panel card-purple">
+                <h2> Datos de Estudiantes</h2>
+                <div id="estudiantes-list" class="estudiantes-container"></div>
+            </div>
+
+            <div class="sidebar">
+                <div class="panel card-purple">
+                    <h2> Estadísticas</h2>
+                    <div id="estadisticas" class="stats-container"></div>
+                </div>
+
+                <div class="panel card-purple">
+                    <h2> Acciones</h2>
+                    <div class="botones">
+                        <button id="btn-cargar" class="btn-purple"> Cargar Estudiantes</button>
+                        <button id="btn-activos" class="btn-purple"> Estudiantes Activos</button>
+                        <button id="btn-excelentes" class="btn-purple"> Excelentes</button>
+                        <button id="btn-promedio" class="btn-purple"> Calcular Promedio</button>
+                        <button id="btn-reset" class="btn-purple-secondary"> Reiniciar Vista</button>
+                    </div>
+                </div>
+
+                <div class="panel card-purple">
+                    <h2> Nuevo Estudiante</h2>
+                    <form id="form-estudiante" class="form-estudiante">
+                        <div class="form-group">
+                            <input type="text" id="nombre" placeholder="Nombre completo" required class="input-purple">
+                        </div>
+                        <div class="form-group">
+                            <select id="curso" class="input-purple">
+                                <option value="JavaScript">JavaScript</option>
+                                <option value="React">React</option>
+                                <option value="Node.js">Node.js</option>
+                                <option value="Vue">Vue</option>
+                                <option value="Angular">Angular</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="number" id="nota" placeholder="Nota (0-100)" min="0" max="100" required class="input-purple">
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="activo" checked>
+                                <span class="checkmark"></span>
+                                Estudiante Activo
+                            </label>
+                        </div>
+                        <button type="submit" class="btn-purple">🎓 Agregar Estudiante</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Módulos ES6 -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
